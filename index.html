@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Amr &amp; Souad — Engagement</title>
+  <meta name="description" content="Amr &amp; Souad's Engagement · January 7, 2027 · Rehana Hall">
+  <meta name="theme-color" content="#4a2d3c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amr &amp; Souad — Engagement">
+  <meta property="og:description" content="January 7, 2027 · Rehana Hall, Shibin El Qanater">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23b08a62' stroke-width='7'%3E%3Ccircle cx='38' cy='52' r='26'/%3E%3Ccircle cx='62' cy='52' r='26'/%3E%3C/svg%3E">
+
+  <!-- Same fonts and settings as the original invitation -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>#intro,.music,.scroll-cue{display:none!important}body.locked{overflow:auto;height:auto}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body class="locked">
+
+  <!-- Shared artwork -->
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <symbol id="rings" viewBox="0 0 120 80">
+      <g fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle class="draw" pathLength="1" cx="47" cy="46" r="26"/>
+        <circle class="draw" pathLength="1" cx="73" cy="46" r="26"/>
+        <path class="draw" pathLength="1" d="M67 20l-5-7 5-6h12l5 6-5 7z"/>
+        <path class="draw" pathLength="1" d="M62 13h22M70 7l-2 6 5 7 5-7-2-6"/>
+      </g>
+    </symbol>
+    <symbol id="sprig" viewBox="0 0 120 200">
+      <path d="M14 196C30 150 26 104 52 66S96 22 108 6" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+      <g fill="currentColor" opacity=".55">
+        <path d="M25 160c-16-3-22-14-23-25 14 2 23 11 23 25z"/>
+        <path d="M27 140c14-7 27-3 33 5-11 8-24 7-33-5z"/>
+        <path d="M32 112c-15-6-19-18-18-29 13 4 20 15 18 29z"/>
+        <path d="M42 87c15-4 26 3 30 12-12 5-25 1-30-12z"/>
+        <path d="M58 58c-10-11-9-23-5-32 9 8 12 20 5 32z"/>
+        <path d="M76 40c13 0 22 8 23 17-12 1-21-5-23-17z"/>
+      </g>
+      <g transform="translate(108 8)" fill="currentColor">
+        <g opacity=".45"><circle cy="-6" r="4.5"/><circle cx="6" cy="-1" r="4.5"/><circle cx="4" cy="6" r="4.5"/><circle cx="-4" cy="6" r="4.5"/><circle cx="-6" cy="-1" r="4.5"/></g>
+        <circle cy="1" r="2.4"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ===== Opening: the sealed envelope ===== -->
+  <div id="intro">
+    <p class="intro-eyebrow">You are invited</p>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-card">
+        <svg class="card-rings"><use href="#rings"/></svg>
+        <span class="card-names">Amr &amp; Souad</span>
+        <span class="card-date">07 · 01 · 2027</span>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal"><span>A<i>&amp;</i>S</span></div>
+    </div>
+    <button type="button" class="btn btn-light" id="openBtn">
+      <span>Open Invitation</span><i></i><span lang="ar" dir="rtl">افتح الدعوة</span>
+    </button>
+  </div>
+
+  <button type="button" class="music" id="musicBtn" aria-pressed="false" aria-label="Play music" hidden>
+    <span class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></span>
+    <span class="music-label">Play</span>
+  </button>
+  <audio id="bgm" src="audio/wedding-song.mp3" preload="auto" loop></audio>
+
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <main id="invite" inert>
+
+    <section class="hero">
+      <div class="arch">
+        <svg class="sprig sprig-l" aria-hidden="true"><use href="#sprig"/></svg>
+        <svg class="sprig sprig-r" aria-hidden="true"><use href="#sprig"/></svg>
+        <svg class="hero-rings reveal" aria-hidden="true"><use href="#rings"/></svg>
+        <p class="eyebrow reveal" style="--d:.25s">The Engagement of</p>
+        <h1 class="names reveal" style="--d:.45s">
+          <span>Amr</span><span class="amp">&amp;</span><span>Souad</span>
+        </h1>
+        <div class="rule reveal" style="--d:.7s"><i></i></div>
+        <p class="hero-date reveal" style="--d:.85s">January 7, 2027</p>
+        <p class="hero-place reveal" style="--d:1s">Rehana Hall</p>
+      </div>
+    </section>
+
+    <section class="band verse-sec" id="details">
+      <p class="verse reveal" lang="ar" dir="rtl">﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾</p>
+      <p class="verse-ref reveal" style="--d:.2s" lang="ar" dir="rtl">سورة الروم · الآية ٢١</p>
+    </section>
+
+    <section class="sec">
+      <p class="eyebrow reveal">With Joyful Hearts</p>
+      <h2 class="title reveal" style="--d:.1s">A beautiful beginning</h2>
+      <p class="text reveal" style="--d:.2s">Together with our families, we would be honoured to have you with us as we celebrate our engagement and begin a new chapter, side by side.</p>
+      <p class="text-ar reveal" style="--d:.3s" lang="ar" dir="rtl">بكل الحب، نتشرف بدعوتكم لمشاركتنا فرحة خطوبتنا، فحضوركم يُكمل سعادتنا.</p>
+    </section>
+
+    <section class="sec date-sec">
+      <p class="eyebrow reveal">Save the Date</p>
+      <div class="date-row reveal" style="--d:.1s">
+        <span>Thursday</span><strong>07</strong><span>January</span>
+      </div>
+      <p class="year reveal" style="--d:.2s">2027</p>
+      <div class="calendar reveal" style="--d:.25s" aria-label="January 2027, the 7th highlighted">
+        <p class="cal-title">January 2027</p>
+        <div class="cal-grid" id="calendar"></div>
+      </div>
+      <p class="countdown reveal" id="countdown"></p>
+    </section>
+
+    <section class="sec venue-sec">
+      <div class="venue reveal">
+        <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12.2a7 7 0 1 0-14 0C5 15.8 12 22 12 22z"/><circle cx="12" cy="9.8" r="2.6"/></svg>
+        <p class="eyebrow">The Venue</p>
+        <h2 class="venue-name">Rehana Hall</h2>
+        <p class="venue-ar" lang="ar" dir="rtl">قاعة ريحانة</p>
+        <p class="venue-address">Shibin El Qanater<br>Qalyubia Governorate, Egypt</p>
+        <p class="venue-address-ar" lang="ar" dir="rtl">شبين القناطر · محافظة القليوبية</p>
+        <a class="btn btn-solid" href="https://maps.app.goo.gl/gnAMteYh1RfhVMN56?g_st=awb" target="_blank" rel="noopener noreferrer">
+          <span>View on Google Maps</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="band closing">
+      <svg class="foot-rings reveal" aria-hidden="true"><use href="#rings"/></svg>
+      <p class="closing-line reveal" style="--d:.1s">We can't wait to celebrate with you</p>
+      <p class="foot-names reveal" style="--d:.2s">Amr <span>&amp;</span> Souad</p>
+      <p class="foot-date reveal" style="--d:.3s">07 · 01 · 2027</p>
+    </footer>
+  </main>
+
+  <button type="button" class="scroll-cue" id="scrollCue">
+    <span>Scroll to discover</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l6 6 6-6M6 12l6 6 6-6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
